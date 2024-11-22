@@ -1,2 +1,12 @@
 # DL-P2
  
+| Date      | Task                                                                                          | Description                                                                                                                  | Completion |
+|-----------|-----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|------------|
+| Nov 22nd  | Begin Literature Review                                                                       | Review literature on autoencoders, focusing on stacked autoencoders and their applications in feature extraction.            | [ ]        |
+| Nov 23rd  | Setup Computational Environment & Acquire Data                                                | Setup necessary tools (e.g., Python, TensorFlow) and acquire datasets like Kuzushiji-MNIST.                                  | [ ]        |
+| Nov 24th  | Coding: Implement SAE                                                                         | Implement the SAE with 5 hidden layers, train on the dataset, and test reconstruction accuracy.                             | [ ]        |
+| Nov 25th  | Add Supervised Classifier                                                                     | Develop a supervised classifier using bottleneck features and evaluate initial classification accuracy.                     | [ ]        |
+| Nov 26th  | Implement Penalty Function                                                                    | Code and test the modified loss function with a penalty for enhanced discrimination in the latent space.                    | [ ]        |
+| Nov 27th  | Generate and Test on New Images                                                               | Generate new images with added noise, use the decoder, and evaluate the classification robustness on these images.          | [ ]        |
+| Nov 28th  | Perform Comprehensive Evaluations                                                             | Compare network sizes and classification results, use confusion matrices, and document computational time and resource use. | [ ]        |
+| Nov 29th  | Finalize Report                                                                               | Write and review the methodology, results, discussion sections, and ensure clarity and coherence in the report.             | [ ]        |
