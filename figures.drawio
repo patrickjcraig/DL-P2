@@ -1,11 +1,11 @@
 <mxfile host="65bd71144e">
     <diagram id="2iTBXICIFVDs4Ma1cu01" name="Planning">
-        <mxGraphModel dx="1430" dy="625" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="1" shadow="0">
+        <mxGraphModel dx="1563" dy="1142" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="1" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
                 <mxCell id="108" value="" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" parent="1" vertex="1">
-                    <mxGeometry x="770" y="280" width="360" height="120" as="geometry"/>
+                    <mxGeometry x="770" y="280" width="470" height="120" as="geometry"/>
                 </mxCell>
                 <mxCell id="2" value="$$Encoder$$" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
                     <mxGeometry x="108.26666666666665" y="293.1578947368421" width="107.2" height="176.8421052631579" as="geometry"/>
@@ -142,11 +142,11 @@
                         <mxRectangle width="764" height="143" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="82" value="$$ J(w) = \frac{1}{2N} \sum_{i=1}^N (t_i-y_i)^2 + \lambda \frac{1}{K} \sum_{i=1}^{K} d_i$$" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;" parent="1" vertex="1">
-                    <mxGeometry x="920" y="316.21000000000004" width="60" height="30" as="geometry"/>
+                <mxCell id="82" value="$$ J(w) = \frac{\alpha}{2N} \sum_{i=1}^N (t_i-y_i)^2 + \lambda_1 \frac{1}{K} \sum_{i=1}^{K} d_i + \lambda_2\sum_{j=0}^M W_j^2$$" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;" parent="1" vertex="1">
+                    <mxGeometry x="970" y="316.21000000000004" width="60" height="30" as="geometry"/>
                 </mxCell>
                 <mxCell id="88" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;$$Cost \space Function$$&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=25;" parent="1" vertex="1">
-                    <mxGeometry x="885.37" y="366.58" width="129.26" height="30" as="geometry"/>
+                    <mxGeometry x="940.37" y="366.58" width="129.26" height="30" as="geometry"/>
                 </mxCell>
                 <mxCell id="107" value="" style="group" parent="1" vertex="1" connectable="0">
                     <mxGeometry x="920" y="800" width="550" height="258" as="geometry"/>
@@ -181,8 +181,14 @@
                 <mxCell id="101" value="$$Manhattan \space Distance$$" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;" parent="103" vertex="1">
                     <mxGeometry y="158.25773195876295" width="129.41176470588235" height="79.7938144329897" as="geometry"/>
                 </mxCell>
-                <mxCell id="110" value="&lt;b style=&quot;border-color: var(--border-color); font-size: 12px;&quot;&gt;&lt;font style=&quot;border-color: var(--border-color); font-size: 15px;&quot;&gt;Should we add a regularization term to promote sparsity in the weights?&lt;/font&gt;&lt;/b&gt;" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;fontSize=15;position2=0;" parent="1" vertex="1">
-                    <mxGeometry x="1120" y="140" width="250" height="140" as="geometry"/>
+                <mxCell id="110" value="&lt;b style=&quot;border-color: var(--border-color); font-size: 12px;&quot;&gt;&lt;font style=&quot;border-color: var(--border-color); font-size: 15px;&quot;&gt;Should we add a regularization term to promote sparsity in the weights?&lt;/font&gt;&lt;/b&gt;" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;fontSize=15;position2=0.24;" parent="1" vertex="1">
+                    <mxGeometry x="1120" y="140" width="250" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="112" value="$$&amp;nbsp;&lt;br&gt;&lt;br&gt;$$" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="1180" y="333.90000000000003" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="114" value="&lt;b style=&quot;border-color: var(--border-color); font-size: 12px;&quot;&gt;&lt;font style=&quot;border-color: var(--border-color); font-size: 15px;&quot;&gt;Should we add a hyperparameter to control MSE?&lt;/font&gt;&lt;/b&gt;" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;fontSize=15;position2=0.36;" vertex="1" parent="1">
+                    <mxGeometry x="770" y="103.16" width="250" height="186.84" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
