@@ -1,0 +1,4 @@
+epochs,k_batches,gamma,C_param,kernel,latent_size,dropout_rate,SVM_accuracy,SAE_loss
+1,64,scale,8,rbf,70,0.0,0.907,0.03642493858933449
+1,64,scale,8,rbf,80,0.0,0.9013,0.03607647866010666
+1,64,scale,8,rbf,90,0.0,0.9034,0.03459523990750313
